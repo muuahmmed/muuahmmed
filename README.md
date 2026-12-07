@@ -26,6 +26,9 @@ Excel, Power Query, Power Pivot, DAX.
 Power BI, DAX, star schema.
 Sales, profit and employee performance with year-over-year and month-over-month time intelligence, a calendar table, and a star schema over the Wide World Importers CSVs.
 
+### Airline Company Data Warehouse (ITI Tech Leaps, September 2025)
+Informatica PowerCenter, SQL, star and snowflake schema, automated ETL, OLAP cubes. Built during the ITI Tech Leaps programme; it is not published as a repository yet.
+
 ---
 
 ## Machine learning notebooks
@@ -46,12 +49,13 @@ The rest are practice projects from 2024 and 2025: [Bookly](https://github.com/m
 
 Ten certificates are on my LinkedIn with credential IDs; the full list with IDs, dates and what each one covers is in [CERTIFICATES.md](CERTIFICATES.md).
 
-- **DataCamp:** Data Analyst in Power BI (Sep 2026), Data Analysis in Excel (Jun 2026)
+- **DataCamp:** Data Analyst in Power BI (Sep 2026, 50 hours, 17 courses), Data Analysis in Excel (Jun 2026)
 - **LeetCode:** SQL 50, Crack SQL Interview in 50 Questions (Apr 2026)
-- **HackerRank:** SQL Intermediate (Oct 2025)
+- **HackerRank:** SQL Basic (Sep 2025), SQL Intermediate (Oct 2025)
 - **Sprints:** AI and Machine Learning Foundations (May 2025)
 - **Orange Digital Center Egypt:** Machine Learning (Dec 2024)
-- **National Telecommunication Institute:** Artificial Intelligence (Sep 2024), Machine Learning for Data Analysis (Jul 2024)
+- **NTI x Huawei Egyptian Talent Academy:** HCIA AI track, 80 hours (Sep to Oct 2024)
+- **National Telecommunication Institute:** Artificial Intelligence (Sep 2024), Machine Learning for Data Analysis (Jul to Aug 2024, 120 hours)
 - **Udemy:** The Complete 2022 Flutter and Dart Development Course (Jun 2024)
 - **Cisco Networking Academy:** CCNAv7 Introduction to Networks (Oct 2022)
 - **EF SET:** English C1 Advanced, 69/100 (Feb 2025)
