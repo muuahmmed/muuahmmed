@@ -6,7 +6,7 @@
 
 [![Email](https://img.shields.io/badge/Email-ahmed12s3462%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed12s3462@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed_Magdy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-magdy-b8a37a1a8/)
-<a href="https://github.com/muuahmmed"><img src="https://img.shields.io/badge/GitHub-muuahmmed-181717?style=for-the-badge&logo=github&logoColor=white#gh-light-mode-only" alt="GitHub" /><img src="https://img.shields.io/badge/GitHub-muuahmmed-6E7681?style=for-the-badge&logo=github&logoColor=white#gh-dark-mode-only" alt="GitHub" /></a>
+<a href="https://github.com/muuahmmed"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-muuahmmed-6E7681?style=for-the-badge&logo=github&logoColor=white"><img src="https://img.shields.io/badge/GitHub-muuahmmed-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></picture></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=650&lines=Data+Analyst+%7C+BI+Developer;SQL+Server+%C2%B7+Power+BI+%C2%B7+DAX;Bronze+%E2%86%92+Silver+%E2%86%92+Gold+data+warehouses;Turning+raw+data+into+decisions" alt="Data Analyst | BI Developer | SQL Server and Power BI" />
 
