@@ -6,11 +6,12 @@ Full list, newest first. Credential IDs are the issuer's own, copied from my Lin
 
 | Certificate | Issuer | Issued | Credential ID |
 |---|---|---|---|
-| Data Analyst in Power BI, career track | DataCamp | Sep 2026 | 930047 |
+| Data Analyst in Power BI, career track (50 hours, 17 courses) | DataCamp | Sep 2026 | 930047 |
 | Data Analysis in Excel | DataCamp | Jun 2026 | 6f53d7cc2728cab587ba88a2a2e74bebb0c9dd8b |
 | SQL 50, Crack SQL Interview in 50 Questions | LeetCode | Apr 2026 | 10175900 |
 | SQL (Intermediate) | HackerRank | Oct 2025 | 9FEB12353446 |
-| Machine Learning for Data Analysis | National Telecommunication Institute | Jul 2024 | 129312 |
+| SQL (Basic) | HackerRank | Sep 2025 | not shown on the credential |
+| Machine Learning for Data Analysis (120 hours) | National Telecommunication Institute | Jul to Aug 2024 | 129312 |
 
 ## AI and machine learning
 
@@ -19,6 +20,7 @@ Full list, newest first. Credential IDs are the issuer's own, copied from my Lin
 | AI and Machine Learning Foundations | Sprints | May 2025 | SPR-78I0XH |
 | Machine Learning | Orange Digital Center Egypt | Dec 2024 | not shown on the credential |
 | Artificial Intelligence (AI) | National Telecommunication Institute | Sep 2024 | not shown on the credential |
+| HCIA AI track, 80 hours | NTI x Huawei Egyptian Talent Academy | Sep to Oct 2024 | not shown on the credential |
 
 ## Software and networking
 
@@ -32,6 +34,12 @@ Full list, newest first. Credential IDs are the issuer's own, copied from my Lin
 | Test | Result | Date |
 |---|---|---|
 | EF SET | C1 Advanced, 69/100 overall. Reading 78/100 (C2), Listening 59/100 (B2) | Feb 2025 |
+
+## Training and projects
+
+| Item | Detail |
+|---|---|
+| ITI Tech Leaps, Airline Company Data Warehouse project | Sep 2025. Informatica PowerCenter, star and snowflake schema, automated ETL, OLAP cubes. Not published as a repository yet |
 
 ## In progress
 
