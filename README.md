@@ -6,7 +6,7 @@
 
 [![Email](https://img.shields.io/badge/Email-ahmed12s3462%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed12s3462@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed_Magdy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-magdy-b8a37a1a8/)
-[![GitHub](https://img.shields.io/badge/GitHub-muuahmmed-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muuahmmed)
+<a href="https://github.com/muuahmmed"><img src="https://img.shields.io/badge/GitHub-muuahmmed-181717?style=for-the-badge&logo=github&logoColor=white#gh-light-mode-only" alt="GitHub" /><img src="https://img.shields.io/badge/GitHub-muuahmmed-6E7681?style=for-the-badge&logo=github&logoColor=white#gh-dark-mode-only" alt="GitHub" /></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=650&lines=Data+Analyst+%7C+BI+Developer;SQL+Server+%C2%B7+Power+BI+%C2%B7+DAX;Bronze+%E2%86%92+Silver+%E2%86%92+Gold+data+warehouses;Turning+raw+data+into+decisions" alt="Data Analyst | BI Developer | SQL Server and Power BI" />
 
@@ -117,10 +117,22 @@ B.Sc. Computer Science and Artificial Intelligence, Benha University, October 20
 
 <div align="center">
 
-<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muuahmmed&theme=github" alt="GitHub profile summary" />
-<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muuahmmed&theme=github" alt="Top languages by repository" />
-<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=muuahmmed&theme=github" alt="Top languages by commit" />
-<img height="160" src="https://streak-stats.demolab.com?user=muuahmmed&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="Contribution streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muuahmmed&theme=github_dark">
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muuahmmed&theme=github" alt="GitHub profile summary">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muuahmmed&theme=github_dark">
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muuahmmed&theme=github" alt="Top languages by repository">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=muuahmmed&theme=github_dark">
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=muuahmmed&theme=github" alt="Top languages by commit">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=muuahmmed&hide_border=true&theme=github-dark-blue&date_format=j%20M%5B%20Y%5D">
+  <img height="160" src="https://streak-stats.demolab.com?user=muuahmmed&hide_border=true&theme=default&date_format=j%20M%5B%20Y%5D" alt="Contribution streak">
+</picture>
 
 </div>
 
